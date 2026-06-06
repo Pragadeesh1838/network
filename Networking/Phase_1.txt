@@ -1,0 +1,268 @@
+=================================================================
+PHASE 1 - COMPUTER COMMUNICATION FOUNDATIONS
+=================================================================
+
+---------------------------------------------------------------
+1. WHAT IS COMMUNICATION?
+---------------------------------------------------------------
+
+Definition:
+Communication is the process of transferring information from one
+entity to another.
+
+Components:
+
+1. Sender
+   - Creates and sends information.
+
+2. Message
+   - The information being transmitted.
+
+3. Medium
+   - The path through which information travels.
+
+4. Receiver
+   - Receives the information.
+
+Example:
+
+Sender:
+    You
+
+Message:
+    "Hello"
+
+Medium:
+    Wi-Fi, Ethernet Cable, Fiber Cable
+
+Receiver:
+    Your Friend
+
+Communication Flow:
+
+Sender
+   ↓
+Message
+   ↓
+Medium
+   ↓
+Receiver
+
+---------------------------------------------------------------
+2. WHAT IS DATA?
+---------------------------------------------------------------
+
+Definition:
+
+Data is information represented in a form that a computer can
+process.
+
+Examples:
+
+Text
+Images
+Audio
+Video
+Files
+
+Computers ultimately represent all data using binary.
+
+---------------------------------------------------------------
+3. WHY DO COMPUTERS USE BINARY?
+---------------------------------------------------------------
+
+Computers are electronic devices.
+
+Electronic circuits reliably represent two states:
+
+OFF = 0
+ON  = 1
+
+These states form the Binary Number System.
+
+Everything in a computer eventually becomes:
+
+0
+1
+
+Examples:
+
+Text
+Images
+Videos
+Programs
+
+All are stored as binary.
+
+---------------------------------------------------------------
+4. BITS AND BYTES
+---------------------------------------------------------------
+
+Bit:
+
+Smallest unit of data.
+
+Possible Values:
+
+0
+1
+
+Byte:
+
+8 Bits
+
+Example:
+
+01000001
+
+contains 8 bits.
+
+Conversions:
+
+1 Byte = 8 Bits
+1 KB   = 1024 Bytes
+1 MB   = 1024 KB
+1 GB   = 1024 MB
+1 TB   = 1024 GB
+
+---------------------------------------------------------------
+5. ENCODING
+---------------------------------------------------------------
+
+Problem:
+
+Humans use characters.
+
+Computers use binary.
+
+Solution:
+
+Encoding
+
+Encoding maps characters to numeric values.
+
+Examples:
+
+A = 65
+B = 66
+a = 97
+
+ASCII Example:
+
+Character:
+A
+
+Decimal:
+65
+
+Binary:
+01000001
+
+Character:
+a
+
+Decimal:
+97
+
+Binary:
+01100001
+
+Important:
+
+65 may represent:
+
+Number 65
+
+OR
+
+Character A
+
+depending on context and encoding.
+
+Common Encodings:
+
+ASCII
+Unicode
+UTF-8
+
+UTF-8 is the most widely used today.
+
+---------------------------------------------------------------
+6. SIGNALS
+---------------------------------------------------------------
+
+Definition:
+
+Signals carry information through a medium.
+
+Types:
+
+1. Electrical Signals
+2. Optical Signals
+3. Radio Signals
+
+Binary Data:
+
+1010
+
+may be represented as:
+
+Voltage Changes
+Light Pulses
+Radio Waves
+
+---------------------------------------------------------------
+7. ELECTRICAL VS WIRELESS COMMUNICATION
+---------------------------------------------------------------
+
+Electrical Communication:
+
+Medium:
+Copper Cable
+
+Examples:
+Ethernet
+
+Advantages:
+
+Reliable
+Fast
+Stable
+
+Disadvantages:
+
+Requires physical cable
+
+---------------------------------------------------------------
+
+Wireless Communication:
+
+Medium:
+Air
+
+Examples:
+
+Wi-Fi
+Bluetooth
+Cellular Networks
+
+Advantages:
+
+Mobility
+Convenience
+
+Disadvantages:
+
+Interference
+Signal Loss
+Easier To Intercept
+
+Security Risk:
+
+Anyone nearby may receive radio signals.
+
+Therefore encryption is important.
+
+=================================================================
+END OF PHASE 1
+=================================================================

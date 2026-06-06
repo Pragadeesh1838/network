@@ -1,0 +1,462 @@
+=================================================================
+PHASE 2 - NETWORKING FUNDAMENTALS
+=================================================================
+
+---------------------------------------------------------------
+1. WHAT IS A NETWORK?
+---------------------------------------------------------------
+
+Definition:
+
+A network is a collection of interconnected devices that can
+communicate and share resources.
+
+Examples:
+
+Computers
+Phones
+Servers
+Printers
+Routers
+
+Goals:
+
+Communication
+Resource Sharing
+Data Exchange
+
+---------------------------------------------------------------
+2. LAN (LOCAL AREA NETWORK)
+---------------------------------------------------------------
+
+Definition:
+
+A network covering a small geographical area.
+
+Examples:
+
+Home
+Office
+College Lab
+
+Characteristics:
+
+High Speed
+Low Latency
+Privately Managed
+
+---------------------------------------------------------------
+3. WAN (WIDE AREA NETWORK)
+---------------------------------------------------------------
+
+Definition:
+
+A network connecting multiple LANs across large distances.
+
+Examples:
+
+Corporate Networks
+Internet
+
+Characteristics:
+
+Large Coverage
+Uses Routers
+Higher Latency
+
+---------------------------------------------------------------
+4. INTERNET
+---------------------------------------------------------------
+
+Definition:
+
+A global network of interconnected networks.
+
+Internet ≠ Single Network
+
+Internet = Network of Networks
+
+Path:
+
+Device
+ ↓
+Router
+ ↓
+ISP
+ ↓
+Internet
+ ↓
+Destination
+
+---------------------------------------------------------------
+5. ISP (INTERNET SERVICE PROVIDER)
+---------------------------------------------------------------
+
+Purpose:
+
+Provides Internet Connectivity.
+
+Examples:
+
+Jio
+Airtel
+BSNL
+
+Responsibilities:
+
+Public IP Assignment
+Routing Traffic
+Internet Access
+
+---------------------------------------------------------------
+6. MAC ADDRESS
+---------------------------------------------------------------
+
+Definition:
+
+Layer 2 hardware address of a network interface.
+
+Example:
+
+00:11:22:33:44:55
+
+Purpose:
+
+Communication inside a LAN.
+
+Characteristics:
+
+Unique
+Used By Switches
+Not Routable Across Internet
+
+---------------------------------------------------------------
+7. HUB
+---------------------------------------------------------------
+
+Definition:
+
+Layer 1 device that repeats incoming signals.
+
+Operation:
+
+Receive Signal
+ ↓
+Send To Every Port
+
+Problems:
+
+Collisions
+Inefficiency
+No Intelligence
+
+---------------------------------------------------------------
+8. SWITCH
+---------------------------------------------------------------
+
+Definition:
+
+Layer 2 device that forwards frames using MAC addresses.
+
+Uses:
+
+CAM Table
+
+CAM Table Stores:
+
+MAC Address
+Port Number
+
+Example:
+
+AA:AA:AA → Port 1
+BB:BB:BB → Port 2
+
+Unknown MAC:
+
+Flood To All Ports
+Except Incoming Port
+
+Benefits:
+
+Efficient
+Reduced Traffic
+Separate Collision Domains
+
+---------------------------------------------------------------
+9. ROUTER
+---------------------------------------------------------------
+
+Definition:
+
+Layer 3 device connecting different networks.
+
+Purpose:
+
+Inter-network Communication
+
+Uses:
+
+IP Addresses
+
+Routing Table Example:
+
+192.168.1.0/24 → Local
+0.0.0.0/0      → ISP
+
+---------------------------------------------------------------
+10. IP ADDRESS
+---------------------------------------------------------------
+
+Definition:
+
+Logical address identifying devices in a network.
+
+Example:
+
+192.168.1.10
+
+Functions:
+
+Network Identification
+Host Identification
+
+Types:
+
+Private IP
+Public IP
+
+---------------------------------------------------------------
+11. SUBNETTING
+---------------------------------------------------------------
+
+Purpose:
+
+Divide a network into smaller networks.
+
+Example:
+
+192.168.1.10/24
+
+Meaning:
+
+24 Bits = Network Portion
+8 Bits  = Host Portion
+
+Benefits:
+
+Efficient Address Usage
+Improved Security
+Better Management
+
+---------------------------------------------------------------
+12. ROUTING
+---------------------------------------------------------------
+
+Definition:
+
+Process of forwarding packets between networks.
+
+Decision Process:
+
+Destination IP
+ ↓
+Routing Table
+ ↓
+Longest Prefix Match
+ ↓
+Next Hop
+
+Example:
+
+10.0.0.0/8
+10.10.0.0/16
+10.10.20.0/24
+
+Destination:
+
+10.10.20.55
+
+Selected Route:
+
+10.10.20.0/24
+
+---------------------------------------------------------------
+13. ARP
+---------------------------------------------------------------
+
+Address Resolution Protocol
+
+Purpose:
+
+Convert IP Address → MAC Address
+
+Example:
+
+Need:
+
+192.168.1.50
+
+ARP Request:
+
+Who Has 192.168.1.50?
+
+ARP Reply:
+
+I Am 192.168.1.50
+
+MAC:
+AA:BB:CC:DD:EE:FF
+
+---------------------------------------------------------------
+14. NAT
+---------------------------------------------------------------
+
+Network Address Translation
+
+Purpose:
+
+Allow many private devices to share one public IP.
+
+Example:
+
+192.168.1.10
+ ↓
+49.x.x.x
+
+PAT:
+
+Uses Ports To Differentiate Connections.
+
+Example:
+
+192.168.1.10:5000
+ ↓
+49.x.x.x:30001
+
+Benefits:
+
+Conserves IPv4 Addresses
+Hides Internal Addressing
+
+---------------------------------------------------------------
+15. DHCP
+---------------------------------------------------------------
+
+Dynamic Host Configuration Protocol
+
+Purpose:
+
+Automatic Network Configuration
+
+Provides:
+
+IP Address
+Subnet Mask
+Default Gateway
+DNS Server
+
+Process:
+
+DORA
+
+Discover
+Offer
+Request
+Acknowledge
+
+---------------------------------------------------------------
+16. DNS
+---------------------------------------------------------------
+
+Domain Name System
+
+Purpose:
+
+Convert Domain Name → IP Address
+
+Example:
+
+google.com
+ ↓
+142.x.x.x
+
+DNS Hierarchy:
+
+Root
+ ↓
+TLD
+ ↓
+Authoritative DNS
+ ↓
+Answer
+
+Common Records:
+
+A
+AAAA
+MX
+CNAME
+
+---------------------------------------------------------------
+17. ACCESS POINT
+---------------------------------------------------------------
+
+Purpose:
+
+Connect Wireless Devices To Network
+
+SSID:
+
+Wi-Fi Network Name
+
+Examples:
+
+Home_WiFi
+Office_WiFi
+
+Security:
+
+WPA2
+WPA3
+
+Threats:
+
+Rogue AP
+Evil Twin
+Password Cracking
+
+---------------------------------------------------------------
+18. FIREWALL
+---------------------------------------------------------------
+
+Purpose:
+
+Allow Or Block Traffic Based On Rules.
+
+Checks:
+
+IP Address
+Port
+Protocol
+Connection State
+
+Example:
+
+Allow:
+443 HTTPS
+
+Block:
+23 Telnet
+
+Firewall ≠ NAT
+
+NAT:
+Address Translation
+
+Firewall:
+Traffic Filtering
+
+=================================================================
+END OF PHASE 2
+=================================================================
